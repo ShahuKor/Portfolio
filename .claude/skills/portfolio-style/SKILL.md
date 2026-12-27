@@ -1,0 +1,39 @@
+---
+name: portfolio-style
+description: Shahu's rules for this portfolio site. Read before writing or changing any code, text or design in this repo, including blog posts, project pages, button labels and error messages.
+---
+
+# Portfolio style
+
+This is Shahu's own site, his backyard, not an interview. It was hand coded and should keep feeling that way.
+
+## Code
+- Simple code a person would write. No clever tricks, no abstractions for things used once.
+- Follow what the repo already does: Next.js app router, Tailwind classes in the JSX, small components, data in plain arrays.
+- Few comments. When one helps, keep it short, like `// create api connection`. Never explain what the code already says.
+- Keep each piece of data in one place. Projects live in `lib/projects.ts`.
+- Don't add a package for something small.
+
+## Text
+- Informal, short, simple words. Write like a senior dev explaining something to a friend: minimal, but it lands.
+- Say what the thing does and what was annoying or fun about it.
+- A bit playful, not too much. About one light line per section, and none is fine too.
+- No LinkedIn English: spearheaded, leveraged, passionate, production-grade, scalable, robust, seamless, cutting-edge, hands-on experience.
+- No overselling, even when it is true. Say it once, plainly.
+- No em dashes, no "not just X but Y", no neat groups of three.
+- Contractions are good.
+- Never make up facts, numbers, feelings or stories for Shahu. If something is missing, put `[placeholder: what is needed]` and list it when handing over.
+
+| Instead of | Write |
+| --- | --- |
+| Diagnosed and resolved client-reported bugs across multiple interconnected systems | Fixed bugs clients reported. Usually meant digging through TypeScript, C# and two databases to find the cause. |
+| A production-ready SaaS platform for a modern, engaging learning experience | Upload a PDF, get the summary as reels you can swipe through. |
+
+## Design
+- Keep the bones: narrow column, dashed lines that run past the edges, grey palette, Inter, light and dark.
+- Small interesting details are welcome if they say something about Shahu. No gradients, glows, glass cards or animation for the sake of it.
+- The handwritten font is only for the keyboard line in the footer. Shahu doesn't like it anywhere else.
+- Dashed lines between sections are strings that pluck when the mouse crosses them (`components/string-line.tsx`). No cursor followers or mouse gradients.
+- Work experience comes first and is never hidden behind a click. Projects come second.
+- When unsure, show less.
+- Check mobile and desktop, in light and dark, before calling it done.

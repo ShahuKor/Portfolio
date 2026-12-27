@@ -1,29 +1,22 @@
-import Link from "next/link";
+import { Shantell_Sans } from "next/font/google";
+import Piano from "./piano";
+import StringLine from "./string-line";
+
+const handwriting = Shantell_Sans({ subsets: ["latin"], weight: "400" });
 
 export default function Footer() {
-  const footerlinks = [
-    { title: "About Me", href: "/about-me" },
-    { title: "Projects", href: "/projects" },
-    { title: "Learnings", href: "/learnings" },
-    { title: "Blog", href: "/blogs" },
-  ];
   return (
-    <div className="py-20">
-      <div className="flex flex-col items-center justify-center gap-5 text-xs font-light text-neutral-700/60 md:text-sm dark:text-neutral-300/60">
-        <p>Designed and Developed by Shahu Kor</p>
-
-        <div className="flex gap-5">
-          {footerlinks.map((footer, index) => (
-            <Link
-              href={footer.href}
-              key={index}
-              className="underline-(--color-secondary) text-xs font-medium tracking-wide text-(--color-secondary)/50 hover:underline md:text-sm"
-            >
-              {footer.title}
-            </Link>
-          ))}
-        </div>
-      </div>
-    </div>
+    <footer className="relative flex flex-col items-center gap-5 py-16">
+      <StringLine />
+      <p
+        className={`${handwriting.className} text-sm text-(--color-secondary)`}
+      >
+        I play keyboard. Go on, press something.
+      </p>
+      <Piano />
+      <p className="mt-4 text-xs text-(--color-secondary)">
+        Made by Shahu Kor in Dublin
+      </p>
+    </footer>
   );
 }

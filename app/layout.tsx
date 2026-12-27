@@ -5,13 +5,14 @@ import { Navbar } from "@/components/navbar";
 import { ThemeProvider } from "next-themes";
 
 const inter = Inter({
+  subsets: ["latin"],
   weight: ["400", "500", "600", "700", "800"],
 });
 
 export const metadata: Metadata = {
-  title: "Shahu Kor | Full-Stack & Backend Developer",
+  title: "Shahu Kor | Software Engineer",
   description:
-    "Shahu Kor (Shahu Abhay Kor) is a full-stack and backend developer based in Dublin, specializing in Node.js, Next.js, PostgreSQL, AWS, and scalable system design. Passionate about distributed systems, backend architecture, and building production-grade web applications.",
+    "Shahu Kor (Shahu Abhay Kor) is a software engineer in Dublin. Work, projects and a blog.",
 };
 
 export default function RootLayout({
