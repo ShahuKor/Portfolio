@@ -3,12 +3,12 @@ import { resume } from "@/lib/links";
 
 export const Hero = () => {
   return (
-    <div className="pb-14 md:pb-20">
-      <h1 className="text-4xl font-bold tracking-tight text-(--color-primary) md:text-5xl">
+    <div className="pb-10 md:pb-12">
+      <h1 className="text-3xl font-bold tracking-tight text-(--color-primary) md:text-4xl">
         Hey, I&apos;m Shahu.
       </h1>
 
-      <div className="max-w-xl space-y-4 pt-6 text-base leading-relaxed text-(--color-secondary) md:text-lg">
+      <div className="max-w-xl space-y-3 pt-4 text-[15px] leading-relaxed text-(--color-secondary)">
         <p>
           I&apos;m a software engineer based in Dublin. I&apos;m interested in
           web development and backend development.
@@ -24,7 +24,7 @@ export const Hero = () => {
         </p>
       </div>
 
-      <div className="mt-8 flex items-center gap-3 text-sm font-medium">
+      <div className="mt-6 flex items-center gap-3 text-[13px] font-medium">
         <a
           href="#contact"
           className="rounded-md bg-neutral-900 px-3 py-1.5 text-neutral-100 transition-colors hover:bg-neutral-700 dark:bg-neutral-200 dark:text-neutral-800 dark:hover:bg-neutral-400"

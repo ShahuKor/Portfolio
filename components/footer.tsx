@@ -6,7 +6,7 @@ const handwriting = Shantell_Sans({ subsets: ["latin"], weight: "400" });
 
 export default function Footer() {
   return (
-    <footer className="relative flex flex-col items-center gap-5 py-16">
+    <footer className="relative flex flex-col items-center gap-5 py-10">
       <StringLine />
       <p
         className={`${handwriting.className} text-sm text-(--color-secondary)`}

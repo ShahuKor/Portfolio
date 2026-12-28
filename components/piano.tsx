@@ -15,11 +15,18 @@ const whiteKeys = [
   { name: "high E", note: 16 },
 ];
 
+const createAudio = () => {
+  // play even when the iphone is on silent
+  const nav = navigator as Navigator & { audioSession?: { type: string } };
+  if (nav.audioSession) nav.audioSession.type = "playback";
+  return new AudioContext();
+};
+
 export default function Piano() {
   const audio = useRef<AudioContext | null>(null);
 
   const play = (note: number) => {
-    audio.current ??= new AudioContext();
+    audio.current ??= createAudio();
     const ctx = audio.current;
     const osc = ctx.createOscillator();
     const gain = ctx.createGain();

@@ -28,11 +28,11 @@ export const Navbar = () => {
     <motion.nav
       initial={false}
       animate={{ boxShadow: scrolled ? "var(--shadow-custom)" : "none" }}
-      className="fixed inset-x-0 top-0 z-50 mx-auto flex max-w-4xl items-center justify-between bg-white/80 px-6 py-2 backdrop-blur-sm md:px-8 dark:bg-black/80"
+      className="fixed inset-x-0 top-0 z-50 mx-auto flex max-w-3xl items-center justify-between bg-white/80 px-6 py-2 backdrop-blur-sm md:px-8 dark:bg-black/80"
     >
       <Link href="/">
         <Image
-          className="size-9 rounded-full md:size-10"
+          className="size-9 rounded-full"
           src="/profile.jpeg"
           alt="Shahu, back to home"
           height={40}

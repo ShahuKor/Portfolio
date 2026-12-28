@@ -30,7 +30,7 @@ export default async function ProjectPage({ params }: Props) {
 
   return (
     <PageFrame>
-      <div className="pb-16">
+      <div className="pb-12">
         <Link
           href="/#projects"
           className="text-sm text-(--color-secondary) underline-offset-4 hover:underline"
@@ -38,10 +38,10 @@ export default async function ProjectPage({ params }: Props) {
           ← All projects
         </Link>
 
-        <h1 className="mt-8 text-3xl font-bold tracking-tight text-(--color-primary) md:text-4xl">
+        <h1 className="mt-6 text-2xl font-bold tracking-tight text-(--color-primary) md:text-3xl">
           {project.title}
         </h1>
-        <p className="mt-3 text-base text-(--color-secondary) md:text-lg">
+        <p className="mt-2 text-[15px] text-(--color-secondary)">
           {project.description}
         </p>
 
@@ -72,10 +72,10 @@ export default async function ProjectPage({ params }: Props) {
           width={1280}
           height={720}
           priority
-          className="mt-10 h-auto w-full rounded-lg border border-neutral-200 dark:border-neutral-200/20"
+          className="mt-8 h-auto w-full rounded-lg border border-neutral-200 dark:border-neutral-200/20"
         />
 
-        <div className="mt-10 max-w-xl space-y-4 text-base leading-relaxed text-(--color-secondary)">
+        <div className="mt-8 max-w-xl space-y-3 text-[15px] leading-relaxed text-(--color-secondary)">
           {project.about.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
@@ -86,7 +86,7 @@ export default async function ProjectPage({ params }: Props) {
         </div>
 
         {project.screenshots && (
-          <div className="mt-14 flex flex-col gap-10">
+          <div className="mt-10 flex flex-col gap-8">
             {project.screenshots.map((shot) => (
               <figure key={shot.src}>
                 <Image

@@ -27,11 +27,11 @@ export default function CardBlogs({
           sizes="(max-width: 768px) 100vw, 50vw"
         />
       </div>
-      <p className="mt-4 text-xs text-(--color-secondary)">{date}</p>
-      <h2 className="mt-1 font-semibold tracking-tight text-(--color-primary) underline-offset-4 group-hover:underline">
+      <p className="mt-3 text-xs text-(--color-secondary)">{date}</p>
+      <h2 className="mt-1 text-[15px] font-semibold tracking-tight text-(--color-primary) underline-offset-4 group-hover:underline">
         {title}
       </h2>
-      <p className="mt-1 text-[15px] leading-relaxed text-(--color-secondary)">
+      <p className="mt-1 text-sm leading-relaxed text-(--color-secondary)">
         {description}
       </p>
     </Link>

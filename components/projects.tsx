@@ -6,7 +6,7 @@ import Section from "./section";
 export const Projects = () => {
   return (
     <Section id="projects" title="Things I've built">
-      <div className="grid gap-x-8 gap-y-12 md:grid-cols-2">
+      <div className="grid gap-x-6 gap-y-8 md:grid-cols-2">
         {projects.map((project) => (
           <Link
             key={project.slug}
@@ -22,10 +22,10 @@ export const Projects = () => {
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>
-            <h3 className="mt-4 font-semibold tracking-tight text-(--color-primary) underline-offset-4 group-hover:underline">
+            <h3 className="mt-3 text-[15px] font-semibold tracking-tight text-(--color-primary) underline-offset-4 group-hover:underline">
               {project.title}
             </h3>
-            <p className="mt-1 text-[15px] leading-relaxed text-(--color-secondary)">
+            <p className="mt-1 text-sm leading-relaxed text-(--color-secondary)">
               {project.description}
             </p>
           </Link>

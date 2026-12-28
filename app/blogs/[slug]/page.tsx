@@ -32,27 +32,29 @@ export default async function BlogPage({ params }: Props) {
 
   return (
     <PageFrame>
-      <div className="mx-auto max-w-3xl pb-16">
+      <div className="pb-12">
         <Link
           href="/blogs"
           className="text-sm text-(--color-secondary) underline-offset-4 hover:underline"
         >
           ← All posts
         </Link>
-        <p className="mt-8 text-sm text-gray-400">{blog.date}</p>
+        <p className="mt-8 text-sm text-(--color-secondary)">{blog.date}</p>
         <div className="mt-2">
           <Image
             src={blog.coverImage}
             alt={blog.title}
             width={900}
             height={200}
-            className="h-40 w-full rounded-lg object-cover sm:h-60 lg:h-80"
+            className="h-40 w-full rounded-lg object-cover sm:h-60 lg:h-72"
           />
         </div>
 
-        <h1 className="mt-4 mb-6 text-3xl font-bold">{blog.title}</h1>
+        <h1 className="mt-4 mb-6 text-2xl font-bold tracking-tight text-(--color-primary) md:text-3xl">
+          {blog.title}
+        </h1>
 
-        <article className="prose prose-neutral dark:prose-invert max-w-none">
+        <article className="prose prose-sm prose-neutral dark:prose-invert max-w-none md:text-[15px]">
           <MDXRemote source={blog.content} />
         </article>
       </div>

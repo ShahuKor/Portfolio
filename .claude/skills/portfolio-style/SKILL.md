@@ -23,8 +23,7 @@ This is Shahu's own site, his backyard, not an interview. It was hand coded and 
 - No tagline lines that try to sound meaningful, like "software that helps get musicians paid". Say the plain fact.
 - No em dashes, no "not just X but Y", no neat groups of three.
 - Contractions are good.
-- Work experience is clear and professional, not chatty: start with what was done (Built, Fixed, Investigate), name the actual tech, simple words. No jokes, no bragging, no vague lines. It can be longer.
-- Work points say what was built and what changed because of it. Keep the how for interviews.
+- Work experience is clear and professional, not chatty: start with what was done (Built, Fixed, Investigate), name the actual tech, simple words. No jokes, no bragging, no vague lines. Keep it short.
 - Don't name clients or describe bugs that make an employer's product look bad.
 - Never make up facts, numbers, feelings or stories for Shahu. If something is missing, put `[placeholder: what is needed]` and list it when handing over.
 
@@ -39,5 +38,7 @@ This is Shahu's own site, his backyard, not an interview. It was hand coded and 
 - The handwritten font is only for the keyboard line in the footer. Shahu doesn't like it anywhere else.
 - Dashed lines between sections are strings that pluck when the mouse crosses them (`components/string-line.tsx`). No cursor followers or mouse gradients.
 - Work experience comes first and is never hidden behind a click. Projects come second.
+- Work experience is one or two short paragraphs per job, an overall picture in Shahu's own words. No bullets (looks like a resume) and no label/description tables (AI slop). The detailed points belong in the resume.
+- Compact: `max-w-3xl` page, body text 14-15px, tight section spacing. Shahu doesn't like big fonts, wide pages or lots of empty space.
 - When unsure, show less.
 - Check mobile and desktop, in light and dark, before calling it done.
