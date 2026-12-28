@@ -4,6 +4,11 @@
 
 html {
   scroll-behavior: smooth;
+  background: white;
+}
+
+html.dark {
+  background: black;
 }
 
 @theme inline {
@@ -18,4 +23,24 @@ html {
 .dark {
   --color-primary: var(--color-neutral-100);
   --color-secondary: var(--color-neutral-400);
+}
+
+/* linkedin blue */
+.larp {
+  --color-primary: #0a66c2;
+}
+
+.dark .larp {
+  --color-primary: #71b7fb;
+}
+
+/* the circle in larp.tsx does the animation */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+.larp-closing::view-transition-old(root) {
+  z-index: 1;
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import { LarpProvider } from "@/components/larp";
 import { Navbar } from "@/components/navbar";
 import { ThemeProvider } from "next-themes";
 
@@ -24,8 +25,10 @@ export default function RootLayout({
     <html suppressHydrationWarning lang="en">
       <body className={`${inter.className} antialiased dark:bg-black`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          <Navbar />
-          {children}
+          <LarpProvider>
+            <Navbar />
+            {children}
+          </LarpProvider>
         </ThemeProvider>
       </body>
     </html>

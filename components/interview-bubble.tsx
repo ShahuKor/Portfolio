@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import { useLarp } from "./larp";
 
 // shows a small label when the mouse stays still over the children
 export default function InterviewBubble({
@@ -11,6 +12,7 @@ export default function InterviewBubble({
   const [position, setPosition] = useState<{ x: number; y: number } | null>(
     null,
   );
+  const { larp } = useLarp();
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
   const hide = () => {
@@ -44,7 +46,9 @@ export default function InterviewBubble({
             className="pointer-events-none fixed z-50"
           >
             <div className="absolute bottom-3 left-0 -translate-x-1/2 rounded-xl border border-neutral-600 bg-neutral-800 px-3 py-1.5 text-xs whitespace-nowrap text-white">
-              Let&apos;s discuss this in depth in an interview?
+              {larp
+                ? "Shall our agents find a time to align?"
+                : "Let's discuss this in depth in an interview?"}
               <span className="absolute -bottom-1.5 left-1/2 size-2.5 -translate-x-1/2 rotate-45 border-r border-b border-neutral-600 bg-neutral-800" />
             </div>
           </motion.div>

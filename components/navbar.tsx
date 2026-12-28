@@ -6,6 +6,7 @@ import { motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { useTheme } from "next-themes";
 import { LuSunDim } from "react-icons/lu";
 import { CiDark } from "react-icons/ci";
+import { LarpButton } from "./larp";
 
 const navItems = [
   { title: "Work", href: "/#work" },
@@ -60,14 +61,17 @@ export const Navbar = () => {
         ))}
       </div>
 
-      <button
-        aria-label="Switch between light and dark"
-        className="rounded-full border border-neutral-400 p-0.5 text-neutral-500 dark:border-neutral-500 dark:text-neutral-300"
-        onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
-      >
-        <CiDark className="size-5 dark:hidden" />
-        <LuSunDim className="hidden size-5 dark:block" />
-      </button>
+      <div className="flex items-center gap-2">
+        <LarpButton />
+        <button
+          aria-label="Switch between light and dark"
+          className="rounded-full border border-neutral-400 p-0.5 text-neutral-500 dark:border-neutral-500 dark:text-neutral-300"
+          onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
+        >
+          <CiDark className="size-5 dark:hidden" />
+          <LuSunDim className="hidden size-5 dark:block" />
+        </button>
+      </div>
     </motion.nav>
   );
 };

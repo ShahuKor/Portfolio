@@ -1,11 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
 import { projects } from "@/lib/projects";
+import { Larp } from "./larp";
 import Section from "./section";
 
 export const Projects = () => {
   return (
-    <Section id="projects" title="Things I've built">
+    <Section
+      id="projects"
+      title="Things I've built"
+      larp="Industries I've transformed"
+    >
       <div className="grid gap-x-6 gap-y-8 md:grid-cols-2">
         {projects.map((project) => (
           <Link
@@ -26,7 +31,7 @@ export const Projects = () => {
               {project.title}
             </h3>
             <p className="mt-1 text-sm leading-relaxed text-(--color-secondary)">
-              {project.description}
+              <Larp text={project.larp}>{project.description}</Larp>
             </p>
           </Link>
         ))}

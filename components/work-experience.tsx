@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { ReactNode } from "react";
 import InterviewBubble from "./interview-bubble";
+import { Larp } from "./larp";
 import Section from "./section";
 
 interface Role {
@@ -21,36 +22,32 @@ interface Job {
 const jobs: Job[] = [
   {
     logo: "/spanishpointlogo.png",
-    name: "Spanish Point Technologies",
-    location: "Dublin",
+    name: "Spanish Point",
+    location: "Dublin, Ireland",
     description: (
       <>
         <p>
-          I work on{" "}
-          <a
-            href="https://www.matchingengine.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-(--color-primary) underline decoration-neutral-400 underline-offset-4"
-          >
-            Matching Engine
-          </a>
-          , a product of Spanish Point. Music rights organisations use it to
-          match music to the people who own it and work out who gets paid. The
-          data is huge, from millions to billions of records per client.
+          <Larp text="I stopped thinking in code and started thinking in agents. A planner agent sets the direction, a builder agent ships it, and a critic agent reminds the builder agent to think bigger.">
+            I work on{" "}
+            <a
+              href="https://www.matchingengine.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-(--color-primary) underline decoration-neutral-400 underline-offset-4"
+            >
+              Matching Engine
+            </a>
+            , a complex product that helps music societies match music and
+            distribute royalties to its owners.
+          </Larp>
         </p>
         <p>
-          I started as an intern, mostly writing Cypress UI tests in TypeScript.
-          Now I do everything, building test frameworks, increasing automation
-          coverage, fixing bugs in the React frontend and the .NET backend, and
-          debugging a lot of Spark code in Databricks.
-        </p>
-        <p>
-          I built the API test project for our Matching Engine Members Portal,
-          and a load testing framework in Python that we ran on 500M+ records to
-          get performance insights. I also work a lot on royalty allocation, one
-          of the hardest parts of the product, and handle client deployments
-          every sprint.
+          <Larp text="My agents have agents. Every morning 40 of them join standup. There are no blockers, because I have an agent for blockers. My role is to provide vision, context and a system prompt. I have automated my calendar, my inbox and my gratitude practice, which frees up six hours a day for prompting.">
+            Day to day, I fix bugs across the React frontend, the .NET backend
+            and the Spark code in Databricks. I also build and optimise the
+            automation coverage across the product with UI, API and load tests,
+            and manage client deployments end to end.
+          </Larp>
         </p>
       </>
     ),
@@ -84,7 +81,7 @@ const jobs: Job[] = [
   {
     logo: "/Technetzlogo600.png",
     name: "TechNetz Solutions",
-    location: "India",
+    location: "Nashik, India",
     roles: [
       {
         title: "Software Developer Intern",
@@ -94,18 +91,39 @@ const jobs: Job[] = [
     ],
     description: (
       <p>
-        Mostly, I built REST APIs in Node.js and PostgreSQL backend for a
-        platform that an agriculture business uses to manage its sales,
-        purchases and transport. I worked on the backend in a team of 5.
+        <Larp text="This is where I discovered agents, before agents existed. Back then we called them functions. I was early.">
+          I built REST APIs in Node.js and PostgreSQL for a platform that an
+          agriculture business uses to manage its sales, purchases and
+          transport.
+        </Larp>
       </p>
     ),
     stack: ["JavaScript", "Node.js", "Express", "PostgreSQL"],
   },
 ];
 
+const larpStack = [
+  "Multi-agent orchestration",
+  "Prompt architecture",
+  "Context engineering",
+  "Agentic Agile",
+  "Vibe coding",
+  "MCP for everything",
+  "Autonomous standups",
+  "Rust",
+  "Agent mentorship",
+  "Human in the loop",
+  "Thought leadership",
+  "AGI readiness",
+];
+
 export default function WorkExp() {
   return (
-    <Section id="work" title="Where I've worked">
+    <Section
+      id="work"
+      title="Where I've worked"
+      larp="Where I've created impact"
+    >
       <InterviewBubble>
         <div className="flex flex-col gap-9">
           {jobs.map((job) => (
@@ -168,12 +186,12 @@ export default function WorkExp() {
                 </div>
 
                 <div className="mt-5 flex flex-wrap gap-2">
-                  {job.stack.map((tech) => (
+                  {job.stack.map((tech, index) => (
                     <span
                       key={tech}
                       className="rounded-md border border-dashed border-neutral-300 px-2 py-0.5 text-xs text-(--color-secondary) dark:border-neutral-700"
                     >
-                      {tech}
+                      <Larp text={larpStack[index]}>{tech}</Larp>
                     </span>
                   ))}
                 </div>

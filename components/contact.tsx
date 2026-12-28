@@ -1,12 +1,15 @@
 import { email, socials } from "@/lib/links";
+import { Larp } from "./larp";
 import Section from "./section";
 
 export default function Contact() {
   return (
-    <Section id="contact" title="Say hi">
+    <Section id="contact" title="Say hi" larp="Let's align">
       <p className="max-w-xl text-sm leading-relaxed text-(--color-secondary)">
-        Work stuff, project stuff, a movie I should watch, all good. Just email
-        me.
+        <Larp text="I'm always open to connecting with fellow agent-first leaders. Please allow up to four seconds for my inbox agent to understand your vision.">
+          Work stuff, project stuff, a movie I should watch, all good. Just
+          email me.
+        </Larp>
       </p>
       <a
         href={`mailto:${email}`}

@@ -25,6 +25,7 @@ This is Shahu's own site, his backyard, not an interview. It was hand coded and 
 - Contractions are good.
 - Work experience is clear and professional, not chatty: start with what was done (Built, Fixed, Investigate), name the actual tech, simple words. No jokes, no bragging, no vague lines. Keep it short.
 - Don't name clients or describe bugs that make an employer's product look bad.
+- Larp mode (`components/larp.tsx`) is the one place for LinkedIn slop, on purpose. Home page only, always off by default. Play it dead serious: it should never sound like it knows it's a joke. Mostly agents and AI workflows, with Rust in the intro. Jokes are about tech and LinkedIn culture, never an employer or client, and never a claim someone could believe.
 - Never make up facts, numbers, feelings or stories for Shahu. If something is missing, put `[placeholder: what is needed]` and list it when handing over.
 
 | Instead of | Write |
