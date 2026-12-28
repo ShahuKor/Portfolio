@@ -10,18 +10,17 @@ export const Hero = () => {
 
       <div className="max-w-xl space-y-4 pt-6 text-base leading-relaxed text-(--color-secondary) md:text-lg">
         <p>
-          I&apos;m a software engineer in Dublin. I build web apps, mostly the
-          backend side, and lately a lot of AI stuff too.
+          I&apos;m a software engineer based in Dublin. I&apos;m interested in
+          web development and backend development.
         </p>
         <p>
-          Right now I&apos;m at{" "}
+          Right now I work at{" "}
           <a
             href="#work"
             className="text-(--color-primary) underline decoration-neutral-400 underline-offset-4"
           >
-            Spanish Point
+            Spanish Point.
           </a>
-          , working as a Graduate Software QA Engineer.
         </p>
       </div>
 

@@ -28,9 +28,6 @@ export const Projects = () => {
             <p className="mt-1 text-[15px] leading-relaxed text-(--color-secondary)">
               {project.description}
             </p>
-            <p className="mt-1 text-sm text-neutral-400 dark:text-neutral-500">
-              {project.note}
-            </p>
           </Link>
         ))}
       </div>

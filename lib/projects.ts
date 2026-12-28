@@ -7,7 +7,6 @@ interface Project {
   src: string;
   title: string;
   description: string;
-  note: string;
   slug: string;
   githublink: string;
   website?: string;
@@ -22,7 +21,6 @@ export const projects: Project[] = [
     title: "DiffSense",
     description:
       "A GitHub bot that reviews your pull requests. You host it yourself.",
-    note: "Dismiss its comments and it learns to shut up about them.",
     slug: "diffsense",
     githublink: "https://github.com/ShahuKor/DiffSense",
     website: "https://diffsense-landing.vercel.app/",
@@ -40,7 +38,6 @@ export const projects: Project[] = [
     title: "CutThatPart",
     description:
       "Share just the good part of a YouTube video instead of the whole thing.",
-    note: "Works great on my machine. YouTube blocks it on a server.",
     slug: "cutthatpart",
     githublink: "https://github.com/ShahuKor/CutThatPart",
     about: [
@@ -70,7 +67,6 @@ export const projects: Project[] = [
     src: "/prysm-homepage.png",
     title: "Prysm",
     description: "Chat with a PDF and see exactly where each answer came from.",
-    note: "So you can check it isn't making things up.",
     slug: "prysm",
     githublink: "https://github.com/ShahuKor/PdfRaG",
     about: [
@@ -93,7 +89,6 @@ export const projects: Project[] = [
     src: "/quib-neww.png",
     title: "Quib",
     description: "Turns a long PDF into a short summary you swipe through.",
-    note: "Yes, like reels. But for PDFs.",
     slug: "quib",
     githublink: "https://github.com/ShahuKor/Quib",
     about: [

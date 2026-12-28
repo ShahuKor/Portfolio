@@ -14,9 +14,7 @@ export default function Footer() {
         I play keyboard. Go on, press something.
       </p>
       <Piano />
-      <p className="mt-4 text-xs text-(--color-secondary)">
-        Made by Shahu Kor in Dublin
-      </p>
+      <p className="mt-4 text-xs text-(--color-secondary)">Made by Shahu Kor</p>
     </footer>
   );
 }

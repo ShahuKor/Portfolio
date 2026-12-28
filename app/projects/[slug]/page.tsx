@@ -44,7 +44,6 @@ export default async function ProjectPage({ params }: Props) {
         <p className="mt-3 text-base text-(--color-secondary) md:text-lg">
           {project.description}
         </p>
-        <p className="mt-1 text-sm text-(--color-secondary)">{project.note}</p>
 
         <div className="mt-6 flex gap-5 text-sm font-medium text-(--color-primary)">
           <a

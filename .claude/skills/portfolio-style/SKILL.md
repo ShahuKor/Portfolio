@@ -17,11 +17,15 @@ This is Shahu's own site, his backyard, not an interview. It was hand coded and 
 ## Text
 - Informal, short, simple words. Write like a senior dev explaining something to a friend: minimal, but it lands.
 - Say what the thing does and what was annoying or fun about it.
-- A bit playful, not too much. About one light line per section, and none is fine too.
+- A bit playful, not too much. No jokey one-liners or commentary under things, Shahu finds them cringe.
 - No LinkedIn English: spearheaded, leveraged, passionate, production-grade, scalable, robust, seamless, cutting-edge, hands-on experience.
 - No overselling, even when it is true. Say it once, plainly.
+- No tagline lines that try to sound meaningful, like "software that helps get musicians paid". Say the plain fact.
 - No em dashes, no "not just X but Y", no neat groups of three.
 - Contractions are good.
+- Work experience is clear and professional, not chatty: start with what was done (Built, Fixed, Investigate), name the actual tech, simple words. No jokes, no bragging, no vague lines. It can be longer.
+- Work points say what was built and what changed because of it. Keep the how for interviews.
+- Don't name clients or describe bugs that make an employer's product look bad.
 - Never make up facts, numbers, feelings or stories for Shahu. If something is missing, put `[placeholder: what is needed]` and list it when handing over.
 
 | Instead of | Write |

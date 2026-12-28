@@ -6,53 +6,110 @@ interface Role {
   title: string;
   from: string;
   to: string;
-  points: ReactNode[];
 }
 
 interface Job {
   logo: string;
   name: string;
   location: string;
+  about?: ReactNode;
   roles: Role[];
+  points: ReactNode[];
   stack: string[];
 }
+
+// makes the main bit of a point easier to spot
+const Mark = ({ children }: { children: ReactNode }) => (
+  <span className="font-medium text-(--color-primary)">{children}</span>
+);
 
 const jobs: Job[] = [
   {
     logo: "/spanishpointlogo.png",
     name: "Spanish Point Technologies",
     location: "Dublin",
+    about: (
+      <>
+        I work on{" "}
+        <a
+          href="https://www.matchingengine.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-(--color-primary) underline decoration-neutral-400 underline-offset-4"
+        >
+          Matching Engine
+        </a>
+        , a product of Spanish Point. Music rights organisations use it to match
+        music to the people who own it and work out who gets paid. I work with
+        multiple music societies, and the data is huge, from millions to
+        billions of music usage records per client.
+      </>
+    ),
     roles: [
       {
         title: "Graduate Software QA Engineer",
-        from: "[month]",
+        from: "Sept '26",
         to: "Present",
-        points: ["[placeholder: what you do in this role]"],
       },
       {
         title: "Software Engineering Intern",
         from: "May '26",
-        to: "[month]",
-        points: [
-          <>
-            Built the API tests for the Members Portal of{" "}
-            <a
-              href="https://www.matchingengine.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-(--color-primary) underline decoration-neutral-400 underline-offset-4"
-            >
-              Matching Engine
-            </a>
-            . There was nothing there before, so I set it up from scratch.
-          </>,
-          "Azure login was blocking the tests, so I made Selenium log in like a normal person and grab the token.",
-          "Every test class was logging in by itself, 10 seconds each. Now they all share one login, so it's 10 seconds for the whole run.",
-          "Also fixed bugs that clients reported. Usually that meant digging through TypeScript, C#, SQL and Cosmos DB to find where it actually broke.",
-        ],
+        to: "Aug '26",
       },
     ],
-    stack: ["TypeScript", "C#", "SQL", "Cosmos DB", "Selenium"],
+    points: [
+      <>
+        Built the{" "}
+        <Mark>API test framework for the Matching Engine Members Portal</Mark>{" "}
+        from scratch. The portal had no API tests before this. Now there are
+        almost 40, and I also set them up to run in our deployment pipeline on
+        dev, QA and staging.
+      </>,
+      <>
+        <Mark>Fixed production bugs</Mark> in the React and TypeScript frontend
+        and the C# / .NET backend. Also resolved DevOps issues in our Azure
+        pipelines and deployments.
+      </>,
+      <>
+        Roughly doubled the automation coverage for{" "}
+        <Mark>royalty allocation</Mark>, the part that works out how the money
+        gets split. It&apos;s one of the hardest areas of the product, with a
+        lot of rules and calculation logic, which means a lot of edge cases and
+        heavy regression testing. Also refactored the old tests and optimised
+        the whole setup so they run faster.
+      </>,
+      <>
+        Handle the <Mark>regression validation</Mark> for the entire allocation
+        logic every sprint, and regularly add new API test scenarios based on
+        production bugs.
+      </>,
+      <>
+        Built a <Mark>load testing framework</Mark> in Python with Locust, and
+        used it to compare search on Cosmos DB and Databricks with 10, 50 and
+        100 concurrent users. Also ran it on a client&apos;s UAT environment
+        with 500M+ records. My scripts turn all the runs into one clean Excel
+        report, with averages, failed requests and more.
+      </>,
+      <>
+        Investigate <Mark>client-reported issues</Mark> in royalty allocation,
+        tracing them through the Spark code in Databricks to find the root
+        cause, then fixing it or proposing a fix.
+      </>,
+    ],
+    stack: [
+      "TypeScript",
+      "React",
+      "C# / .NET",
+      "Python",
+      "SQL Server",
+      "Cosmos DB",
+      "Databricks",
+      "Azure",
+      "Azure DevOps",
+      "Cypress",
+      "Selenium",
+      "Locust",
+    ],
   },
   {
     logo: "/Technetzlogo600.png",
@@ -63,12 +120,12 @@ const jobs: Job[] = [
         title: "Software Developer Intern",
         from: "Aug '24",
         to: "Jan '25",
-        points: [
-          "Wrote APIs for an app that runs an agriculture business: sales, purchases, transport and users.",
-          "Added roles and permissions, so people can only touch what they're supposed to.",
-          "We were a team of 5. I worked on the backend, turning what the client asked for into actual services.",
-        ],
       },
+    ],
+    points: [
+      "Built REST APIs in Node.js and PostgreSQL for a resource management platform used by an agriculture business, covering sales, purchases, transport and users.",
+      "Implemented role-based access control across the platform.",
+      "Worked in a team of 5, turning client requirements into backend services.",
     ],
     stack: ["JavaScript", "Node.js", "Express", "PostgreSQL"],
   },
@@ -103,7 +160,7 @@ export default function WorkExp() {
                 <div
                   key={role.title}
                   className={
-                    job.roles.length > 1 ? "relative pb-6 pl-6 last:pb-0" : ""
+                    job.roles.length > 1 ? "relative pb-3 pl-6 last:pb-0" : ""
                   }
                 >
                   {/* timeline */}
@@ -126,13 +183,15 @@ export default function WorkExp() {
                       {role.from} - {role.to}
                     </p>
                   </div>
-                  <div className="mt-2 max-w-xl space-y-1.5 text-[15px] leading-normal text-(--color-secondary)">
-                    {role.points.map((point, index) => (
-                      <p key={index}>{point}</p>
-                    ))}
-                  </div>
                 </div>
               ))}
+
+              <div className="mt-4 max-w-xl space-y-2.5 text-[15px] leading-normal text-(--color-secondary)">
+                {job.about && <p>{job.about}</p>}
+                {job.points.map((point, index) => (
+                  <p key={index}>{point}</p>
+                ))}
+              </div>
 
               <div className="mt-5 flex flex-wrap gap-2">
                 {job.stack.map((tech) => (
